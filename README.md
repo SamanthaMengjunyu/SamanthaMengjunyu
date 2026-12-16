@@ -6,7 +6,7 @@
 
 ### 你好，我是 Sasa。
 
-我在广州做 AI 产品。设计剪辑工具时，我和同事一起试剪，琢磨一段视频里哪几秒值得留下。下班后，我又在想，一只像素猫应该发多久的呆？
+我在广州做 AI 产品。设计剪辑工具时，我和同事一起试剪，琢磨一段视频里哪几秒值得留下。下班后，我又在想，一只像素猫抬起头的时候，背上的花纹应该怎么动？
 
 我把主页做成了一座可以走进去的园子。沿荷塘走到小拙亭，案上的手卷里有我的作品和履历。想多坐一会儿，可以听一曲《流水》，也可以在兰花笺上写几个字。
 
@@ -28,13 +28,16 @@
 
 ### 造物手记
 
-<a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img align="right" width="29%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/chestnut.gif" alt="像素猫小栗在纸箱旁找玩具"></a>
+<p align="center">
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="39%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli.gif" alt="灰虎斑小栗的正面和背面，尾巴随动作摆动"></a>
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="59%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="低伏与挺身时小栗的像素图及三个角度的骨架"></a>
+</p>
 
-[小栗](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) 用一个只有 1,534 个参数的 GRU 猜下一步该做什么。我拿真实猫咪的行为记录训练它，发现猜中下一个动作，和猜中它会停多久，是两件事。
+[小栗](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) 最早来自一个念头。要是能随手拖进一张毛线球的照片，让一个很小的图像模型把它变成像素道具，桌上的猫会不会伸爪拨一下？
+
+这一步还在想象里。我先给灰虎斑小栗绑了骨骼，试着让它从低伏到抬头时，前爪一直稳稳踩在地上。[看看动作和骨架](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat)。
 
 还有三个没做完的念头。让人[先试玩故事，再拍电影](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#film)，把一首曲子里的[钟声往后挪两拍](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#music)，以及在 [Tiny Agent](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#agent) 里追问一句，你是从哪儿记住这件事的？
-
-<br clear="right">
 
 <details>
 <summary><strong>行履</strong>　从航拍图像、端侧语音到视频译制</summary>
