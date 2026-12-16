@@ -6,25 +6,25 @@
 
 ### Hi, I’m Sasa.
 
-I’m an AI product manager in Guangzhou. At work, I build prototypes to help us decide which few seconds of a video are worth keeping. After work, I find myself wondering what should happen to a pixel cat’s stripes when it lifts its head.
+I’m an AI product manager in Guangzhou. By day, I build video editing prototypes and try them out with my team to see which few seconds of a clip are worth keeping. After work, I find myself figuring out how a pixel cat can lift its head without its front paws sliding across the floor.
 
-I built my homepage as a garden you can walk through. Follow the lotus pond to the pavilion. My portfolio is in the scroll on the desk. If you have a little time, play a recording of *Flowing Water* or try the brush on a sheet of orchid paper. The garden and my notes are in Chinese.
+I gave these experiments a home in a garden you can walk through. Follow the path beside the lotus pond to Xiaozhuo Pavilion and you’ll find my portfolio in the scroll on the desk. If you’re not in a rush, play a few notes on the guqin, a seven-string zither, or try the ink brush on paper decorated with orchids. The garden and my notes are in Chinese.
 
 <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/"><img src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/pond-dusk.jpg" width="100%" alt="Visit my homepage. The lanterns at Xiaozhuo Pavilion come on at dusk."></a>
 
-### A question behind each project
+### Small gestures behind three projects
 
-**[Xiaozhuo Pavilion](https://github.com/SamanthaMengjunyu/Samantha-creative.github.io) · Can I look up from the page for a moment?**
+**[Xiaozhuo Pavilion](https://github.com/SamanthaMengjunyu/Samantha-creative.github.io) · Looking up from the desk**
 
-Press <kbd>F2</kbd> while writing and the view lifts to the lotus pond. Press it again to return to your draft. The guqin keeps playing.
+Click the brush holder and the guqin slides back to make room for a sheet of orchid paper. After a few lines, press <kbd>F2</kbd> to lift your eyes from the draft to the lotus pond. Press it again to pick up where you left off in your sentence while the guqin plays on.
 
-**[Mystery](https://github.com/SamanthaMengjunyu/Mystery) · What makes a digital card draw feel like your own?**
+**[Mystery](https://github.com/SamanthaMengjunyu/Mystery) · Shuffling with your own hands**
 
-In my open-source app, the path of your mouse and the pauses along the way help shuffle the deck. On Android, you’re already holding the deck in your hand. Give the phone a gentle shake and let it settle. That movement helps decide where to cut.
+When I toss coins for divination, I like that the toss is mine but the outcome is a surprise. I wanted that feeling in this personal open-source app. On desktop, your mouse path and brief pauses feed into the shuffle. On Android, give the phone a gentle shake and let it settle to decide where the deck is cut.
 
-**[AVL-SubtitleOCR](https://github.com/allvoicelab/AVL-SubtitleOCR) · How does a first-time user get to their first subtitle file?**
+**[AVL-SubtitleOCR](https://github.com/allvoicelab/AVL-SubtitleOCR) · Your first subtitle file**
 
-I designed the Windows interface and interactions for this team project at [趣丸千音 (AllVoiceLab)](https://www.allvoicelab.cn/). I put “New task” first, tucked advanced settings into “Expert mode,” and wrote an [illustrated guide](https://github.com/allvoicelab/AVL-SubtitleOCR/blob/main/docs/USER_GUIDE.en.md) from installation to SRT export.
+For this open-source team project at [趣丸千音 (AllVoiceLab)](https://www.allvoicelab.cn/), I designed the Windows client interface and user flow. I put “New task” front and center, tucked advanced parameters into “Expert mode,” and wrote an [illustrated guide](https://github.com/allvoicelab/AVL-SubtitleOCR/blob/main/docs/USER_GUIDE.en.md) from installation to SRT export.
 
 ### Field notes
 
@@ -33,23 +33,23 @@ I designed the Windows interface and interactions for this team project at [趣�
   <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="60%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="The pixel cat and its skeleton from three angles, crouching and rising"></a>
 </p>
 
-[Xiaoli](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) started with a daydream. What if I could drop a photo of a ball onto my desktop, have a tiny image model turn it into pixel art, and watch my cat chase it?
+[Xiaoli](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) started with a simple wish. If I dropped a photo of a ball of yarn onto my desktop and let a tiny image model turn it into a pixel prop, would my cat bat at it?
 
-That part is still a wish. I started with the cat. I fitted a skeleton to a pixel tabby and tried to keep its front paws planted as it lifted its head. [See the poses and the rig](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat).
+The props are still a daydream. First I had to get the cat on its feet. When I rigged this grey tabby, I set myself one rule. As Xiaoli rises from a crouch, the stripes should curve with the spine while both front paws stay planted. [See the poses and the rig](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat).
 
-A few questions are still open. Can I [play through a story before filming it](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#film)? Can I [move a bell two beats later](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#music) without changing the vocal? And when [Tiny Agent](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#agent) remembers something about me, can it show me where it learned it?
+Three other experiments live in the same notebook. Can a writer [play through a branching story before drawing the storyboard](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#film)? If I [nudge a bell two beats later](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#music), can I keep the little breath the singer took just before it rang? If [Tiny Agent](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#agent) takes “I’m in Hangzhou this week” to mean I live there, I can trace that memory back to my own words and correct it.
 
 <details>
 <summary><strong>My path</strong>　From aerial imagery to voice interfaces and video dubbing</summary>
 
-- **趣丸千音 (AllVoiceLab)** · I prototype video editing tools, manage model development projects, evaluate open-source tools, and design dubbing APIs. Which review steps can we do once and reuse across languages?
-- **RayNeo** · I trained an on-device intent classifier for 29 types of offline voice commands, improving accuracy from 83.1% to 95.8%. I also worked on voice interactions involving multiple speakers.
-- **杭州昊舜视讯** · I led a remote annotation team of eight, adapted our labeling platform, and trained models to detect small objects in aerial images.
+- **趣丸千音 (AllVoiceLab)** · I prototype video editing tools, manage in-house model projects, and set up benchmarks for open-source projects. I’m designing a dubbing API so teams can proofread the original transcript once and reuse it across languages.
+- **RayNeo** · I trained an on-device intent classifier for 29 types of offline voice commands, including “Set the brightness to half.” Accuracy rose from 83.1% to 95.8%. I also helped design voice interactions for conversations with multiple speakers.
+- **杭州昊舜视讯** · I led a remote team of eight annotators working on aerial images, customized Label Studio permissions in Django, and trained small-object detection models.
 
 [Read my full timeline →](https://samanthamengjunyu.github.io/Samantha-creative.github.io/portfolio.html#career)
 
 </details>
 
-Working on creative tools, voice interfaces, or agents? I’d love to hear from you.
+If you’re building creative tools, voice interfaces, or agents, I’d be glad to hear from you.
 
 [samanthamengjunyy@gmail.com](mailto:samanthamengjunyy@gmail.com)
