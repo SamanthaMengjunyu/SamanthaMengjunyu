@@ -1,36 +1,52 @@
+<a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/"><img src="./scroll.jpg" width="100%" alt="Sasa · AI product manager. Open the scroll to visit my garden."></a>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SamanthaMengjunyu/SamanthaMengjunyu/main/header-sasa.jpg" width="100%" alt="SaSa / Field Notes — a sunlit desk, plants, and an open notebook." />
+  <strong><a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/">My garden ↗</a></strong> · <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/portfolio.html">Portfolio</a> · <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html">Notes</a> · <a href="https://github.com/SamanthaMengjunyu">中文</a>
 </p>
 
-<p align="right"><a href="https://github.com/SamanthaMengjunyu">中文</a></p>
+### Hi, I’m Sasa.
 
-### Hi, I'm SaSa. I work on AI products.
+I’m an AI product manager in Guangzhou. At work, I build prototypes to help us decide which few seconds of a video are worth keeping. After work, I find myself wondering how long a pixel cat should sit still.
 
-This is where I share small experiments, product notes, and what I learn from working with algorithm and engineering teams.
+I built my homepage as a garden you can walk through. Follow the lotus pond to the pavilion. My portfolio is in the scroll on the desk. If you have a little time, play a recording of *Flowing Water* or try the brush on a sheet of orchid paper. The garden and my notes are in Chinese.
 
-I'm currently interested in voice interaction, agents, and evaluation. In my notes, I want to explain why a problem is worth solving, where an approach gets stuck, and how we decide what to try next.
+<a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/"><img src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/pond-dusk.jpg" width="100%" alt="Visit my homepage. The lanterns at Xiaozhuo Pavilion come on at dusk."></a>
 
-<br>
+### A question behind each project
 
-### In progress
+**[Xiaozhuo Pavilion](https://github.com/SamanthaMengjunyu/Samantha-creative.github.io) · Can I look up from the page for a moment?**
 
-I currently work on multimodal AI projects for the entertainment industry at [趣丸千音 (AllVoiceLab)](https://www.allvoicelab.cn/) — our team site is [here](https://www.allvoicelab.cn/), where we build interesting things around multimodality. In my spare time, I'm a **Collaborator** on a project planned for open source; the repository is still private. I also have an open-source project of my own coming soon — stay tuned ✨
+Press <kbd>F2</kbd> while writing and the view lifts to the lotus pond. Press it again to return to your draft. The guqin keeps playing.
 
-I'll also be adding product notes and small experiments here.
+**[Mystery](https://github.com/SamanthaMengjunyu/Mystery) · What makes a digital card draw feel like your own?**
 
-<br>
+In my open-source app, the path of your mouse and the pauses along the way help shuffle the deck. On Android, you’re already holding the deck in your hand. Give the phone a gentle shake and let it settle. That movement helps decide where to cut.
+
+**[AVL-SubtitleOCR](https://github.com/allvoicelab/AVL-SubtitleOCR) · How does a first-time user get to their first subtitle file?**
+
+I designed the Windows interface and interactions for this team project at [趣丸千音 (AllVoiceLab)](https://www.allvoicelab.cn/). I put “New task” first, tucked advanced settings into “Expert mode,” and wrote an [illustrated guide](https://github.com/allvoicelab/AVL-SubtitleOCR/blob/main/docs/USER_GUIDE.en.md) from installation to SRT export.
+
+### Field notes
+
+<a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img align="right" width="29%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/chestnut.gif" alt="Chestnut the pixel cat looking for a toy beside a cardboard box"></a>
+
+[Chestnut](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) runs on a tiny GRU with 1,534 parameters. I trained it on recordings of real cat behavior. On my small sample, the model got better at predicting the next action than a simple transition table did. How long the cat would linger was another matter.
+
+A few questions are still open. Can I [play through a story before filming it](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#film)? Can I [move a bell two beats later](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#music) without changing the vocal? And when [Tiny Agent](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#agent) remembers something about me, can it show me where it learned it?
+
+<br clear="right">
 
 <details>
-<summary>About me</summary>
+<summary><strong>My path</strong>　From aerial imagery to voice interfaces and video dubbing</summary>
 
-Based in Guangzhou. I joined Quwan in March 2026, after working at RayNeo in Shenzhen.
+- **趣丸千音 (AllVoiceLab)** · I prototype video editing tools, manage model development projects, evaluate open-source tools, and design dubbing APIs. Which review steps can we do once and reuse across languages?
+- **RayNeo** · I trained an on-device intent classifier for 29 types of offline voice commands, improving accuracy from 83.1% to 95.8%. I also worked on voice interactions involving multiple speakers.
+- **杭州昊舜视讯** · I led a remote annotation team of eight, adapted our labeling platform, and trained models to detect small objects in aerial images.
 
-I work with algorithm and engineering teams on product approaches, prototypes, and evaluation. Everything shared here is suitable for public release.
+[Read my full timeline →](https://samanthamengjunyu.github.io/Samantha-creative.github.io/portfolio.html#career)
 
 </details>
 
-<br>
+Working on creative tools, voice interfaces, or agents? I’d love to hear from you.
 
-If you're working on AI products, voice, agents, or evaluation, I'd be happy to exchange ideas.
-
-Email：[samanthamengjunyy@gmail.com](mailto:samanthamengjunyy@gmail.com)
+[samanthamengjunyy@gmail.com](mailto:samanthamengjunyy@gmail.com)
