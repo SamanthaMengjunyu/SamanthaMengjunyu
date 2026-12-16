@@ -29,8 +29,8 @@ I designed the Windows interface and interactions for this team project at [è¶£ä
 ### Field notes
 
 <p align="center">
-  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="39%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli.gif" alt="Front and rear views of Xiaoli, a pixel tabby, moving its tail"></a>
-  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="59%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="The pixel cat and its skeleton from three angles, crouching and rising"></a>
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="38%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-play.gif" alt="Animation of Xiaoli, a grey tabby, walking around a cardboard box to sniff a blue toy"></a>
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="60%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="The pixel cat and its skeleton from three angles, crouching and rising"></a>
 </p>
 
 [Xiaoli](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) started with a daydream. What if I could drop a photo of a ball onto my desktop, have a tiny image model turn it into pixel art, and watch my cat chase it?
