@@ -29,8 +29,8 @@
 ### 造物手记
 
 <p align="center">
-  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="39%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli.gif" alt="灰虎斑小栗的正面和背面，尾巴随动作摆动"></a>
-  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="59%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="低伏与挺身时小栗的像素图及三个角度的骨架"></a>
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="38%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-play.gif" alt="动画演示：灰虎斑小栗绕过纸箱，低头嗅蓝色玩具"></a>
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="60%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="低伏与挺身时小栗的像素图及三个角度的骨架"></a>
 </p>
 
 [小栗](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) 最早来自一个念头。要是能随手拖进一张毛线球的照片，让一个很小的图像模型把它变成像素道具，桌上的猫会不会伸爪拨一下？
