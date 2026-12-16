@@ -6,7 +6,7 @@
 
 ### Hi, I’m Sasa.
 
-I’m an AI product manager in Guangzhou. At work, I build prototypes to help us decide which few seconds of a video are worth keeping. After work, I find myself wondering how long a pixel cat should sit still.
+I’m an AI product manager in Guangzhou. At work, I build prototypes to help us decide which few seconds of a video are worth keeping. After work, I find myself wondering what should happen to a pixel cat’s stripes when it lifts its head.
 
 I built my homepage as a garden you can walk through. Follow the lotus pond to the pavilion. My portfolio is in the scroll on the desk. If you have a little time, play a recording of *Flowing Water* or try the brush on a sheet of orchid paper. The garden and my notes are in Chinese.
 
@@ -28,13 +28,16 @@ I designed the Windows interface and interactions for this team project at [趣�
 
 ### Field notes
 
-<a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img align="right" width="29%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/chestnut.gif" alt="Chestnut the pixel cat looking for a toy beside a cardboard box"></a>
+<p align="center">
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="39%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli.gif" alt="Front and rear views of Xiaoli, a pixel tabby, moving its tail"></a>
+  <a href="https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat"><img width="59%" src="https://raw.githubusercontent.com/SamanthaMengjunyu/Samantha-creative.github.io/master/paper/xiaoli-rig.png" alt="The pixel cat and its skeleton from three angles, crouching and rising"></a>
+</p>
 
-[Chestnut](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) runs on a tiny GRU with 1,534 parameters. I trained it on recordings of real cat behavior. On my small sample, the model got better at predicting the next action than a simple transition table did. How long the cat would linger was another matter.
+[Xiaoli](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat) started with a daydream. What if I could drop a photo of a ball onto my desktop, have a tiny image model turn it into pixel art, and watch my cat chase it?
+
+That part is still a wish. I started with the cat. I fitted a skeleton to a pixel tabby and tried to keep its front paws planted as it lifted its head. [See the poses and the rig](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#cat).
 
 A few questions are still open. Can I [play through a story before filming it](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#film)? Can I [move a bell two beats later](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#music) without changing the vocal? And when [Tiny Agent](https://samanthamengjunyu.github.io/Samantha-creative.github.io/notes.html#agent) remembers something about me, can it show me where it learned it?
-
-<br clear="right">
 
 <details>
 <summary><strong>My path</strong>　From aerial imagery to voice interfaces and video dubbing</summary>
